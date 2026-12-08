@@ -1,0 +1,22 @@
+{
+  "name": "forma-governance-devcon2027",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real sanitized Core Innovation Hub APS Bulk Governance & Executive Telemetry modules (Autodesk DevCon 2027 \u2014 Class 01).",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test test/governance.test.mjs"
+  },
+  "dependencies": {
+    "@aps_sdk/authentication": "^1.0.0",
+    "@aps_sdk/autodesk-sdkmanager": "^1.0.0",
+    "@aps_sdk/construction-account-admin": "^1.2.1",
+    "@aps_sdk/construction-issues": "^1.1.0",
+    "@aps_sdk/data-management": "^1.1.2",
+    "axios": "^1.7.0",
+    "cookie-session": "^2.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0"
+  }
+}
